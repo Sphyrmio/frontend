@@ -57,6 +57,11 @@ export const routes: RouteConfig[] = [
     page: () => import('@/pages/inventory/list.page'),
   },
   {
+    path: '/holds',
+    meta: { requiresAuth: true, layout: 'app', title: '预约', perm: 'hold:use' },
+    page: () => import('@/pages/holds/list.page'),
+  },
+  {
     path: '/403',
     meta: { requiresAuth: false, layout: 'blank', title: '无权限' },
     page: () => import('@/pages/error/403.page'),

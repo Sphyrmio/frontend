@@ -60,6 +60,13 @@ export const ALL_MENUS: MenuItem[] = [
     href: '#/inventory',
     perm: Perm.INVENTORY,
   },
+  {
+    key: 'holds',
+    label: '预约',
+    icon: '📌',
+    href: '#/holds',
+    perm: Perm.HOLD,
+  },
 ]
 
 /** 根据当前用户权限过滤菜单 */

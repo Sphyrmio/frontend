@@ -29,6 +29,7 @@ export const Perm = {
   INBOUND: 'inbound:use',
   OUTBOUND: 'outbound:use',
   INVENTORY: 'inventory:view',
+  HOLD: 'hold:use',
 } as const
 
 export type PermKey = (typeof Perm)[keyof typeof Perm]
